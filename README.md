@@ -53,6 +53,12 @@ Made for crystal PvP and anarchy. The textures stay quiet so you can watch the f
 | 1.16 – 1.16.5   | 5 – 6       | [`K-Pack-1.16-1.16.5.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.16-1.16.5.zip)     |
 | 1.15 – 1.15.2   | 5           | [`K-Pack-1.15-1.15.2.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.15-1.15.2.zip)     |
 | 1.14 – 1.14.4   | 4           | [`K-Pack-1.14-1.14.4.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.14-1.14.4.zip)     |
+| 1.13 – 1.13.2   | 4           | [`K-Pack-1.13-1.13.2.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.13-1.13.2.zip)     |
+| 1.11.1 – 1.12.2 | 3           | [`K-Pack-1.11.1-1.12.2.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.11.1-1.12.2.zip) |
+| 1.11            | 3           | [`K-Pack-1.11.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.11.zip)                   |
+| 1.9 – 1.10.2    | 2           | [`K-Pack-1.9-1.10.2.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.9-1.10.2.zip)       |
+| 1.8.1 – 1.8.9   | 1           | [`K-Pack-1.8.1-1.8.9.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.8.1-1.8.9.zip)     |
+| 1.8             | 1           | [`K-Pack-1.8.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.8.zip)                     |
 
 Pick the zip for your Minecraft version. From 1.20.2 on, one zip covers every version and picks the right files by itself.
 
