@@ -1,0 +1,53 @@
+name: Build
+
+# Validates every pack in packs/<mc-version>/ and zips it to K-Pack-<mc-version>.zip.
+# Runs on pushes/PRs that touch the pack, and is reused by the Release workflow.
+# The zips are uploaded as a workflow artifact, so any build can be downloaded and tested.
+
+on:
+  push:
+    branches: ["main"]
+    paths: ["packs/**", ".github/workflows/**"]
+  pull_request:
+    paths: ["packs/**", ".github/workflows/**"]
+  workflow_dispatch:
+  workflow_call:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate & zip packs
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          mkdir -p dist
+
+          packs=(packs/*/)
+          [ ${#packs[@]} -gt 0 ] || { echo "::error::No packs found in packs/"; exit 1; }
+
+          for dir in "${packs[@]}"; do
+            version="$(basename "$dir")"
+            echo "── $version"
+
+            [ -f "$dir/pack.mcmeta" ] || { echo "::error::$version is missing pack.mcmeta"; exit 1; }
+
+            # Every .json / .mcmeta must parse.
+            find "$dir" -type f \( -name '*.json' -o -name '*.mcmeta' \) -print0 |
+              while IFS= read -r -d '' f; do
+                python3 -m json.tool "$f" >/dev/null || { echo "::error file=$f::Invalid JSON"; exit 1; }
+              done
+
+            zip_path="$PWD/dist/K-Pack-$version.zip"
+            (cd "$dir" && zip -qrX9 "$zip_path" . -x '*.DS_Store' '*Thumbs.db' '*desktop.ini')
+            echo "   $(du -h "$zip_path" | cut -f1)  $(basename "$zip_path")"
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: K-Pack
+          path: dist/*.zip
+          retention-days: 14

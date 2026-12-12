@@ -1,0 +1,102 @@
+name: Release
+
+# Builds one zip per Minecraft version in packs/ and publishes them as a GitHub Release.
+#
+# Trigger it either way:
+#   • push a tag:      git tag v2.0.0 && git push origin v2.0.0
+#   • run manually:    Actions → Release → Run workflow → enter a tag (e.g. v2.0.0)
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v2.0.0) — created on the current commit if it doesn't exist"
+        required: true
+      prerelease:
+        description: "Mark as pre-release"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    uses: ./.github/workflows/build.yml
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PRERELEASE: ${{ inputs.prerelease && '--prerelease' || '' }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: K-Pack
+          path: dist
+
+      - name: Publish release
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists — replacing its zips."
+            gh release upload "$TAG" dist/*.zip --clobber
+          else
+            gh release create "$TAG" dist/*.zip \
+              --target "$GITHUB_SHA" \
+              --title "K-Pack $TAG" \
+              --generate-notes $PRERELEASE
+          fi
+
+  # Publishes the same zips to allminecraft as one release with one file per Minecraft version.
+  # Lives here (not in an `on: release` workflow) because releases made with GITHUB_TOKEN
+  # don't trigger other workflows. Minecraft versions per file come from allminecraft.json.
+  allminecraft:
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4   # for allminecraft.json at the repo root
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: K-Pack
+          path: dist
+
+      - name: Read release notes
+        id: notes
+        shell: bash
+        run: |
+          set -euo pipefail
+          {
+            echo "version=${TAG#v}"
+            echo "body<<__NOTES__"
+            gh release view "$TAG" --json body -q .body
+            echo "__NOTES__"
+          } >> "$GITHUB_OUTPUT"
+
+      - uses: allminecraft/publish-action@v1
+        with:
+          post-id: 224
+          files: dist/*.zip
+          version: ${{ steps.notes.outputs.version }}
+          name: K-Pack ${{ env.TAG }}
+          channel: ${{ inputs.prerelease && 'beta' || 'release' }}
+          changelog: ${{ steps.notes.outputs.body }}

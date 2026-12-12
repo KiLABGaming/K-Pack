@@ -1,0 +1,77 @@
+<div align="center">
+
+<img src="packs/1.20.4/pack.png" width="128" alt="K-Pack icon">
+
+# K-Pack
+
+**A clean, minimal crystal PvP resource pack for Minecraft Java.**
+
+Made for crystal PvP and anarchy. The textures stay quiet so you can watch the fight.
+
+[![Release](https://img.shields.io/github/v/release/KiLABGaming/K-Pack?style=flat-square&label=release&color=7a5cff)](https://github.com/KiLABGaming/K-Pack/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/KiLABGaming/K-Pack/total?style=flat-square&color=7a5cff)](https://github.com/KiLABGaming/K-Pack/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/KiLABGaming/K-Pack/build.yml?style=flat-square&label=build)](https://github.com/KiLABGaming/K-Pack/actions/workflows/build.yml)
+![Minecraft](https://img.shields.io/badge/minecraft-1.20.3%20%E2%80%93%201.20.4-7a5cff?style=flat-square)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)](LICENSE)
+
+### [⬇ Download the latest release](https://github.com/KiLABGaming/K-Pack/releases/latest)
+
+</div>
+
+---
+
+## Features
+
+- **Obsidian and bedrock**: near-black and symmetric, so every face looks the same from any angle.
+- **End crystals**: a vivid violet core inside a clean wireframe.
+- **Respawn anchor**: a plated shell with a recessed amber meter that fills from the bottom and lights the whole channel at full charge.
+- **Glowstone**: four faceted amber crystal clusters, with matching loose-crystal dust.
+- **Combat items**: rounded golden apples and ender pearls, a glowing totem, minimal tools and armour.
+- **Shield**: a clean wood-and-iron shield that sits low in first person, so blocking doesn't cover the screen.
+- **Low fire**: animated flames that stay at the bottom edge of the screen while you burn. Warm red-orange fire and blue-green soul fire.
+- **Quiet particles**: explosions are a brief blink of small dots, crits and enchanted hits are tiny and dim, totem pops are a small plus that fades to a dot, and potion swirls and fire smoke are hidden.
+- **Effects**: see-through XP orbs and a slimmer held-item view.
+- **Ender chest**: obsidian and teal, with a clean symmetric eye.
+- **HUD and GUI**: a dark slate hotbar, and every container screen in dark mode with light, readable titles.
+
+## Download
+
+| Minecraft       | Pack format | File                                                                                                 |
+|-----------------|:-----------:|------------------------------------------------------------------------------------------------------|
+| 1.20.3 – 1.20.4 | 22          | [`K-Pack-1.20.4.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.20.4.zip) |
+
+Every release is listed on the **[Releases](https://github.com/KiLABGaming/K-Pack/releases)** page.
+
+## Install
+
+1. Download the zip for your Minecraft version. Don't unzip it.
+2. Open Minecraft and go to **Options → Resource Packs → Open Pack Folder**.
+3. Drop the zip into that folder.
+4. Move **K-Pack** to the *Selected* column and click **Done**.
+
+<details>
+<summary><b>Full list of changed textures</b></summary>
+
+**Blocks:** obsidian, crying obsidian, bedrock, respawn anchor, glowstone, TNT, fire, soul fire, block breaking animation, ender chest
+
+**Items:** end crystal, totem of undying, golden apple, ender pearl, chorus fruit, glowstone dust, potion, bottle o' enchanting, firework rocket, flint and steel, elytra, bow, arrow, shield, diamond and netherite tools, all armour
+
+**Mobs and effects:** enderman eyes, experience orbs, explosions, totem pop, critical hits, enchanted hits, potion swirls (hidden), fire smoke (hidden), pumpkin blur, sun
+
+**GUI and HUD:** hotbar, hearts, container screens, recipe book, advancements window, options background, loading screen logo, splash texts
+
+**Models:** held item size, shield position
+
+</details>
+
+## Feedback
+
+Found a texture that looks off, or want a different Minecraft version? [Open an issue](https://github.com/KiLABGaming/K-Pack/issues).
+
+## Credits
+
+Made by **KiLAB Gaming**. Minecraft is a trademark of Mojang Studios. This pack is not affiliated with Mojang or Microsoft.
+
+## License
+
+K-Pack is licensed under [CC BY-NC-SA 4.0](LICENSE). You may share and modify it for non-commercial use, as long as you credit **KiLAB**, link back to this repository, and release your changes under the same license. Please don't reupload the unmodified pack elsewhere; link to the [Releases](https://github.com/KiLABGaming/K-Pack/releases) page instead.
