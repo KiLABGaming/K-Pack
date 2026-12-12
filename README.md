@@ -20,6 +20,10 @@ Made for crystal PvP and anarchy. The textures stay quiet so you can watch the f
 
 ---
 
+<p align="center">
+  <img src="docs/showcase.png" alt="K-Pack blocks, items and HUD">
+</p>
+
 ## Features
 
 - **Obsidian and bedrock**: near-black and symmetric, so every face looks the same from any angle.
