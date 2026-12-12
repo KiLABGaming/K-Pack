@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="packs/1.20.4/pack.png" width="128" alt="K-Pack icon">
+<img src="packs/1.20.2-26.4/pack.png" width="128" alt="K-Pack icon">
 
 # K-Pack
 
@@ -11,7 +11,7 @@ Made for crystal PvP and anarchy. The textures stay quiet so you can watch the f
 [![Release](https://img.shields.io/github/v/release/KiLABGaming/K-Pack?style=flat-square&label=release&color=7a5cff)](https://github.com/KiLABGaming/K-Pack/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/KiLABGaming/K-Pack/total?style=flat-square&color=7a5cff)](https://github.com/KiLABGaming/K-Pack/releases)
 [![Build](https://img.shields.io/github/actions/workflow/status/KiLABGaming/K-Pack/build.yml?style=flat-square&label=build)](https://github.com/KiLABGaming/K-Pack/actions/workflows/build.yml)
-![Minecraft](https://img.shields.io/badge/minecraft-1.20.3%20%E2%80%93%201.20.4-7a5cff?style=flat-square)
+![Minecraft](https://img.shields.io/badge/minecraft-1.20.2%20%E2%80%93%2026.4-7a5cff?style=flat-square)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)](LICENSE)
 
 ### [⬇ Download the latest release](https://github.com/KiLABGaming/K-Pack/releases/latest)
@@ -40,9 +40,11 @@ Made for crystal PvP and anarchy. The textures stay quiet so you can watch the f
 
 ## Download
 
-| Minecraft       | Pack format | File                                                                                                 |
-|-----------------|:-----------:|------------------------------------------------------------------------------------------------------|
-| 1.20.3 – 1.20.4 | 22          | [`K-Pack-1.20.4.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.20.4.zip) |
+| Minecraft     | Pack format | File                                                                                                               |
+|---------------|:-----------:|--------------------------------------------------------------------------------------------------------------------|
+| 1.20.2 – 26.4 | 18 – 104    | [`K-Pack-1.20.2-26.4.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.20.2-26.4.zip) |
+
+One zip covers every version from 1.20.2 to 26.4: it picks the right files for your version by itself.
 
 Every release is listed on the **[Releases](https://github.com/KiLABGaming/K-Pack/releases)** page.
 
@@ -62,7 +64,7 @@ Every release is listed on the **[Releases](https://github.com/KiLABGaming/K-Pac
 
 **Mobs and effects:** enderman eyes, experience orbs, explosions, totem pop, critical hits, enchanted hits, potion swirls (hidden), fire smoke (hidden), pumpkin blur, sun
 
-**GUI and HUD:** hotbar, hearts, container screens, recipe book, advancements window, options background, loading screen logo, splash texts
+**GUI and HUD:** hotbar, hearts, container screens, slot hover, recipe book, advancements window, options background (1.20.2 – 1.20.4), loading screen logo, splash texts
 
 **Models:** held item size, shield position
 
