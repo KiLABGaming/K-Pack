@@ -14,7 +14,7 @@ Made for crystal PvP and anarchy. The textures stay quiet so you can watch the f
 ![Minecraft](https://img.shields.io/badge/minecraft-1.8%20%E2%80%93%2026.4-7a5cff?style=flat-square)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)](LICENSE)
 
-### [⬇ Download the latest release](https://github.com/KiLABGaming/K-Pack/releases/latest)
+<a href="https://allminecraft.net/post/224"><picture><source media="(prefers-color-scheme: dark)" srcset="https://allminecraft.net/badge/224/banner.svg?theme=dark&count=site"><source media="(prefers-color-scheme: light)" srcset="https://allminecraft.net/badge/224/banner.svg?theme=light&count=site"><img alt="Download on AllMinecraft" src="https://allminecraft.net/badge/224/banner.svg?theme=dark&count=site" width="420" height="84"></picture></a>
 
 </div>
 
@@ -96,4 +96,4 @@ Made by **KiLAB Gaming**. Minecraft is a trademark of Mojang Studios. This pack 
 
 ## License
 
-K-Pack is licensed under [CC BY-NC-SA 4.0](LICENSE). You may share and modify it for non-commercial use, as long as you credit **KiLAB**, link back to this repository, and release your changes under the same license. Please don't reupload the unmodified pack elsewhere; link to the [Releases](https://github.com/KiLABGaming/K-Pack/releases) page instead.
+K-Pack is licensed under [CC BY-NC-SA 4.0](LICENSE). You may share and modify it for non-commercial use, as long as you credit **KiLAB**, link back to this repository, and release your changes under the same license. K-Pack is published on [AllMinecraft](https://allminecraft.net/post/224) and on [GitHub](https://github.com/KiLABGaming/K-Pack/releases). Please don't reupload the unmodified pack elsewhere; share a link to one of those pages instead.
