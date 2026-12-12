@@ -7,118 +7,118 @@
       104
     ],
     "min_format": 18,
-    "max_format": 104,
-    "overlays": {
-      "entries": [
-        {
-          "directory": "mc1.20.2",
-          "formats": [
-            18,
-            18
-          ],
-          "min_format": 18,
-          "max_format": 18
-        },
-        {
-          "directory": "mc1.20.3-1.20.4",
-          "formats": [
-            22,
-            22
-          ],
-          "min_format": 22,
-          "max_format": 22
-        },
-        {
-          "directory": "mc1.20.5-1.21.1",
-          "formats": [
-            32,
-            34
-          ],
-          "min_format": 32,
-          "max_format": 34
-        },
-        {
-          "directory": "mc1.21.2-1.21.3",
-          "formats": [
-            42,
-            42
-          ],
-          "min_format": 42,
-          "max_format": 42
-        },
-        {
-          "directory": "mc1.21.4-1.21.5",
-          "formats": [
-            46,
-            55
-          ],
-          "min_format": 46,
-          "max_format": 55
-        },
-        {
-          "directory": "mc1.21.6-1.21.8",
-          "formats": [
-            63,
-            64
-          ],
-          "min_format": 63,
-          "max_format": 64
-        },
-        {
-          "directory": "mc1.21.9-1.21.10",
-          "formats": [
-            69,
-            69
-          ],
-          "min_format": 69,
-          "max_format": 69
-        },
-        {
-          "directory": "mc1.21.11",
-          "formats": [
-            75,
-            75
-          ],
-          "min_format": 75,
-          "max_format": 75
-        },
-        {
-          "directory": "mc26.1-26.1.2",
-          "formats": [
-            84,
-            84
-          ],
-          "min_format": 84,
-          "max_format": 84
-        },
-        {
-          "directory": "mc26.2",
-          "formats": [
-            88,
-            88
-          ],
-          "min_format": 88,
-          "max_format": 88
-        },
-        {
-          "directory": "mc26.3",
-          "formats": [
-            97,
-            97
-          ],
-          "min_format": 97,
-          "max_format": 97
-        },
-        {
-          "directory": "mc26.4",
-          "formats": [
-            104,
-            104
-          ],
-          "min_format": 104,
-          "max_format": 104
-        }
-      ]
-    }
+    "max_format": 104
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "mc1.20.2",
+        "formats": [
+          18,
+          18
+        ],
+        "min_format": 18,
+        "max_format": 18
+      },
+      {
+        "directory": "mc1.20.3-1.20.4",
+        "formats": [
+          22,
+          22
+        ],
+        "min_format": 22,
+        "max_format": 22
+      },
+      {
+        "directory": "mc1.20.5-1.21.1",
+        "formats": [
+          32,
+          34
+        ],
+        "min_format": 32,
+        "max_format": 34
+      },
+      {
+        "directory": "mc1.21.2-1.21.3",
+        "formats": [
+          42,
+          42
+        ],
+        "min_format": 42,
+        "max_format": 42
+      },
+      {
+        "directory": "mc1.21.4-1.21.5",
+        "formats": [
+          46,
+          55
+        ],
+        "min_format": 46,
+        "max_format": 55
+      },
+      {
+        "directory": "mc1.21.6-1.21.8",
+        "formats": [
+          63,
+          64
+        ],
+        "min_format": 63,
+        "max_format": 64
+      },
+      {
+        "directory": "mc1.21.9-1.21.10",
+        "formats": [
+          69,
+          69
+        ],
+        "min_format": 69,
+        "max_format": 69
+      },
+      {
+        "directory": "mc1.21.11",
+        "formats": [
+          75,
+          75
+        ],
+        "min_format": 75,
+        "max_format": 75
+      },
+      {
+        "directory": "mc26.1-26.1.2",
+        "formats": [
+          84,
+          84
+        ],
+        "min_format": 84,
+        "max_format": 84
+      },
+      {
+        "directory": "mc26.2",
+        "formats": [
+          88,
+          88
+        ],
+        "min_format": 88,
+        "max_format": 88
+      },
+      {
+        "directory": "mc26.3",
+        "formats": [
+          97,
+          97
+        ],
+        "min_format": 97,
+        "max_format": 97
+      },
+      {
+        "directory": "mc26.4",
+        "formats": [
+          104,
+          104
+        ],
+        "min_format": 104,
+        "max_format": 104
+      }
+    ]
   }
 }
