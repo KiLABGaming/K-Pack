@@ -50,6 +50,9 @@ Made for crystal PvP and anarchy. The textures stay quiet so you can watch the f
 | 1.18.1          | 8           | [`K-Pack-1.18.1.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.18.1.zip)               |
 | 1.18            | 8           | [`K-Pack-1.18.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.18.zip)                   |
 | 1.17 – 1.17.1   | 7           | [`K-Pack-1.17-1.17.1.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.17-1.17.1.zip)     |
+| 1.16 – 1.16.5   | 5 – 6       | [`K-Pack-1.16-1.16.5.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.16-1.16.5.zip)     |
+| 1.15 – 1.15.2   | 5           | [`K-Pack-1.15-1.15.2.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.15-1.15.2.zip)     |
+| 1.14 – 1.14.4   | 4           | [`K-Pack-1.14-1.14.4.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.14-1.14.4.zip)     |
 
 Pick the zip for your Minecraft version. From 1.20.2 on, one zip covers every version and picks the right files by itself.
 
