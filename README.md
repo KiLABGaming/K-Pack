@@ -11,7 +11,7 @@ Made for crystal PvP and anarchy. The textures stay quiet so you can watch the f
 [![Release](https://img.shields.io/github/v/release/KiLABGaming/K-Pack?style=flat-square&label=release&color=7a5cff)](https://github.com/KiLABGaming/K-Pack/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/KiLABGaming/K-Pack/total?style=flat-square&color=7a5cff)](https://github.com/KiLABGaming/K-Pack/releases)
 [![Build](https://img.shields.io/github/actions/workflow/status/KiLABGaming/K-Pack/build.yml?style=flat-square&label=build)](https://github.com/KiLABGaming/K-Pack/actions/workflows/build.yml)
-![Minecraft](https://img.shields.io/badge/minecraft-1.20.2%20%E2%80%93%2026.4-7a5cff?style=flat-square)
+![Minecraft](https://img.shields.io/badge/minecraft-1.17%20%E2%80%93%2026.4-7a5cff?style=flat-square)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)](LICENSE)
 
 ### [⬇ Download the latest release](https://github.com/KiLABGaming/K-Pack/releases/latest)
@@ -40,11 +40,18 @@ Made for crystal PvP and anarchy. The textures stay quiet so you can watch the f
 
 ## Download
 
-| Minecraft     | Pack format | File                                                                                                               |
-|---------------|:-----------:|--------------------------------------------------------------------------------------------------------------------|
-| 1.20.2 – 26.4 | 18 – 104    | [`K-Pack-1.20.2-26.4.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.20.2-26.4.zip) |
+| Minecraft       | Pack format | File                                                                                                                  |
+|-----------------|:-----------:|-----------------------------------------------------------------------------------------------------------------------|
+| 1.20.2 – 26.4   | 18 – 104    | [`K-Pack-1.20.2-26.4.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.20.2-26.4.zip)     |
+| 1.19.4 – 1.20.1 | 13 – 15     | [`K-Pack-1.19.4-1.20.1.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.19.4-1.20.1.zip) |
+| 1.19.3          | 12          | [`K-Pack-1.19.3.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.19.3.zip)               |
+| 1.19 – 1.19.2   | 9           | [`K-Pack-1.19-1.19.2.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.19-1.19.2.zip)     |
+| 1.18.2          | 8           | [`K-Pack-1.18.2.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.18.2.zip)               |
+| 1.18.1          | 8           | [`K-Pack-1.18.1.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.18.1.zip)               |
+| 1.18            | 8           | [`K-Pack-1.18.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.18.zip)                   |
+| 1.17 – 1.17.1   | 7           | [`K-Pack-1.17-1.17.1.zip`](https://github.com/KiLABGaming/K-Pack/releases/latest/download/K-Pack-1.17-1.17.1.zip)     |
 
-One zip covers every version from 1.20.2 to 26.4: it picks the right files for your version by itself.
+Pick the zip for your Minecraft version. From 1.20.2 on, one zip covers every version and picks the right files by itself.
 
 Every release is listed on the **[Releases](https://github.com/KiLABGaming/K-Pack/releases)** page.
 
