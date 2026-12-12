@@ -11,7 +11,7 @@ Made for crystal PvP and anarchy. The textures stay quiet so you can watch the f
 [![Release](https://img.shields.io/github/v/release/KiLABGaming/K-Pack?style=flat-square&label=release&color=7a5cff)](https://github.com/KiLABGaming/K-Pack/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/KiLABGaming/K-Pack/total?style=flat-square&color=7a5cff)](https://github.com/KiLABGaming/K-Pack/releases)
 [![Build](https://img.shields.io/github/actions/workflow/status/KiLABGaming/K-Pack/build.yml?style=flat-square&label=build)](https://github.com/KiLABGaming/K-Pack/actions/workflows/build.yml)
-![Minecraft](https://img.shields.io/badge/minecraft-1.17%20%E2%80%93%2026.4-7a5cff?style=flat-square)
+![Minecraft](https://img.shields.io/badge/minecraft-1.8%20%E2%80%93%2026.4-7a5cff?style=flat-square)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)](LICENSE)
 
 ### [⬇ Download the latest release](https://github.com/KiLABGaming/K-Pack/releases/latest)
